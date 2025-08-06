@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Call of Duty - Games</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS is the same for all pages for a consistent look */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a1a1a;
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background-color: #0d0d0d;
+            padding: 1rem 0;
+            border-bottom: 2px solid #333;
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #ffffff;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+        .nav-links {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #e0e0e0;
+            font-weight: 700;
+        }
+        main {
+            padding: 2rem 0;
+        }
+        .section {
+            background-color: #222222;
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+        }
+        .section-title {
+            font-size: 2rem;
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+            margin-bottom: 1.5rem;
+        }
+        .game-card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .game-card {
+            background-color: #333;
+            border-radius: 8px;
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .game-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+        }
+        .game-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 2px solid #555;
+        }
+        .game-card-content {
+            padding: 1.5rem;
+        }
+        .game-card-content h3 {
+            margin: 0 0 10px;
+            font-size: 1.5rem;
+        }
+        footer {
+            background-color: #0d0d0d;
+            text-align: center;
+            padding: 1.5rem 0;
+            border-top: 2px solid #333;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .nav-links {
+                justify-content: center;
+                gap: 1rem;
+            }
+            .section-title {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">COD</a>
+            <ul class="nav-links">
+                <li><a href="index.html" id="home-link">Home</a></li>
+                <li><a href="history.html" id="history-link">History</a></li>
+                <li><a href="games.html" id="games-link">Games</a></li>
+                <li><a href="multiplayer.html" id="multiplayer-link">Multiplayer</a></li>
+                <li><a href="warzone.html" id="warzone-link">Warzone</a></li>
+                <li><a href="esports.html" id="esports-link">Esports</a></li>
+                <li><a href="contact.html" id="contact-link">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="section">
+                <h1 class="section-title">The Games</h1>
+                <p>Explore some of the most popular and influential titles in the Call of Duty franchise, from classic entries to modern masterpieces.</p>
+            </div>
+
+            <div class="game-card-container">
+                <div class="game-card">
+                    <img src="cod0.jpg" alt="COD Modern Warfare 2">
+                    <div class="game-card-content">
+                        <h3>Modern Warfare II (2022)</h3>
+                        <p>A new era of Call of Duty, featuring a reimagined Modern Warfare experience with an immersive campaign and advanced multiplayer.</p>
+                    </div>
+                </div>
+                <div class="game-card">
+                    <img src="cod11.jpg" alt="COD Black Ops Cold War">
+                    <div class="game-card-content">
+                        <h3>Black Ops Cold War (2020)</h3>
+                        <p>Dive into the geopolitical turmoil of the early 1980s. A direct sequel to the original Black Ops, this game brings back the classic Zombies mode.</p>
+                    </div>
+                </div>
+                <div class="game-card">
+                    <img src="cod12.jpg" alt="COD Vanguard">
+                    <div class="game-card-content">
+                        <h3>Vanguard (2021)</h3>
+                        <p>Return to the origins of the Special Forces and experience the pivotal battles of World War II through the eyes of a multinational group of heroes.</p>
+                    </div>
+                </div>
+                <div class="game-card">
+                    <img src="cod13.jpeg" alt="COD Modern Warfare">
+                    <div class="game-card-content">
+                        <h3>Modern Warfare (2019)</h3>
+                        <p>A gripping and intense re-imagining of the iconic sub-series. This game delivered a powerful single-player campaign and grounded multiplayer.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> COD Fan Site. All rights reserved. Not affiliated with Activision.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
